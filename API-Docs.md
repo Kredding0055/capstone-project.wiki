@@ -249,13 +249,11 @@ RES:
 
 json { "message": "Motorcycle deleted successfully." }
 
-#REVIEWS API
+###REVIEWS API
 
-### **Motorcycle API**
+### **1. Reviews API**
 
-**1
-
-1.1 GET /api/motorcycles/:id/reviews – Get Reviews for a Motorcycle
+**1.1 GET /api/motorcycles/:id/reviews – Get Reviews for a Motorcycle**
 
 REQ:
 
@@ -277,7 +275,7 @@ json [{ "id": 1,
 
 "createdAt": "12-17-2024" }]
 
-1.2 POST /api/motorcycles/:id/reviews – Add a Review
+**1.2 POST /api/motorcycles/:id/reviews – Add a Review**
 
 REQ:
 
@@ -308,7 +306,7 @@ json { "id": 1,
 
 "createdAt": "12-17-2024" }
 
-1.3 PUT /api/reviews/:id – Update a Review
+**1.3 PUT /api/reviews/:id – Update a Review**
 
 REQ:
 
@@ -337,7 +335,7 @@ json { "id": 1,
 
 "createdAt": "12-17-2024" }
 
-1.4 DELETE /api/reviews/:id – Delete a Review
+**1.4 DELETE /api/reviews/:id – Delete a Review**
 
 REQ:
 
@@ -351,7 +349,7 @@ RES:
 
 json { "message": "Review deleted successfully." }
 
-MOTORCYCLE IMAGES API
+#MOTORCYCLE IMAGES API
 
 2.1 GET /api/motorcycles/:id/images – Get Images for a Motorcycle
 
