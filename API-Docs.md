@@ -249,7 +249,7 @@ RES:
 
 json { "message": "Motorcycle deleted successfully." }
 
-###REVIEWS API
+
 
 ### **1. Reviews API**
 
@@ -349,9 +349,9 @@ RES:
 
 json { "message": "Review deleted successfully." }
 
-#MOTORCYCLE IMAGES API
+### **2. MOTORCYCLE IMAGES API**
 
-2.1 GET /api/motorcycles/:id/images – Get Images for a Motorcycle
+**2.1 GET /api/motorcycles/:id/images – Get Images for a Motorcycle**
 
 REQ:
 
@@ -369,7 +369,7 @@ json [{ "id": 1,
 
 "createdAt": "12-17-2024" }]
 
-2.2 POST /api/motorcycles/:id/images – Add an Image
+**2.2 POST /api/motorcycles/:id/images – Add an Image**
 
 REQ:
 
@@ -395,7 +395,7 @@ json { "id": 1,
 
 "createdAt": "12-17-2024" }
 
-2.3 DELETE /api/images/:id – Delete an Image
+**2.3 DELETE /api/images/:id – Delete an Image**
 
 REQ:
 
@@ -409,9 +409,9 @@ RES:
 
 json { "message": "Image deleted successfully." }
 
-FAVORITES API
+### **FAVORITES API**
 
-3.1 GET /api/favorites – Get Favorite Motorcycles
+**3.1 GET /api/favorites – Get Favorite Motorcycles**
 
 REQ:
 
@@ -429,7 +429,7 @@ json [{ "id": 1,
 
 "createdAt": "12-17-2024" }]
 
-3.2 POST /api/favorites – Add a Favorite Motorcycle
+**3.2 POST /api/favorites – Add a Favorite Motorcycle**
 
 REQ:
 
@@ -455,7 +455,7 @@ json { "id": 1,
 
 "createdAt": "12-17-2024" }
 
-3.3 DELETE /api/favorites/:id – Delete a Favorite Motorcycle
+**3.3 DELETE /api/favorites/:id – Delete a Favorite Motorcycle**
 
 REQ:
 
@@ -469,9 +469,9 @@ RES:
 
 json { "message": "Favorite deleted successfully." }
 
-SHOPPING CART API
+### **SHOPPING CART API**
 
-4.1 GET /api/cart – Get Shopping Cart Items
+**4.1 GET /api/cart – Get Shopping Cart Items**
 
 REQ:
 
@@ -491,7 +491,7 @@ json [{ "id": 1,
 
 "createdAt": "12-17-2024" }]
 
-4.2 POST /api/cart – Add a Motorcycle to Cart
+**4.2 POST /api/cart – Add a Motorcycle to Cart**
 
 REQ:
 
@@ -521,7 +521,7 @@ json { "id": 1,
 
 "createdAt": "12-17-2024" }
 
-4.3 PUT /api/cart/:id – Update Cart Item Quantity
+**4.3 PUT /api/cart/:id – Update Cart Item Quantity**
 
 REQ:
 
@@ -547,7 +547,7 @@ json { "id": 1,
 
 "createdAt": "12-17-2024" }
 
-4.4 DELETE /api/cart/:id – Delete a Cart Item
+**4.4 DELETE /api/cart/:id – Delete a Cart Item**
 
 REQ:
 
