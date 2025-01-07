@@ -57,29 +57,49 @@ SHOPPING CART:
 # **USER STORIES**
 
 0.1 GET /api/motorcycles – Get All Motorcycles
+
 Retrieve a list of all motorcycles.
+
 REQ:
+
 No Body
+
 RES:
+
 200 OK
+
 json 
-[
-{
+
+[{
+
 "id": 1,
+
 "ownerId": 1,
+
 "year": 2022,
+
 "make": "Honda",
+
 "model": "CBR500R",
+
 "color": "Red",
+
 "price": 5500,
+
 "miles": "1000",
+
 "city": "New York",
+
 "state": "NY",
+
 "description": "Great bike!",
+
 "createdAt": "12-17-2024"
-}
-]
+
+}]
+
 Error Handling:500 Internal Server Error
+
 json { "error": "An unexpected error occurred while fetching motorcycles." }
 
 0.2 GET /api/motorcycles/:id – Get Motorcycle Details
