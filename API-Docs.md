@@ -97,7 +97,7 @@ Error Handling:500 Internal Server Error
 
 json { "error": "An unexpected error occurred while fetching motorcycles." }
 
-0.2 GET /api/motorcycles/:id – Get Motorcycle Details
+**0.2 GET /api/motorcycles/:id – Get Motorcycle Details**
 
 REQ:
 
@@ -133,7 +133,7 @@ json { "id": 1,
 
 json { "error": "Motorcycle not found." }
 
-0.3 POST /api/motorcycles – Create a New Motorcycle
+**0.3 POST /api/motorcycles – Create a New Motorcycle**
 
 REQ:
 
@@ -192,7 +192,7 @@ json { "id": 1,
 "description": "Great bike!" }
 
 
-0.4 PUT /api/motorcycles/:id – Update a Motorcycle
+**0.4 PUT /api/motorcycles/:id – Update a Motorcycle**
 
 REQ:
 
@@ -235,7 +235,7 @@ json { "id": 1,
 "description": "Great bike!" }
 
 
-0.5 DELETE /api/motorcycles/:id – Delete a Motorcycle
+**0.5 DELETE /api/motorcycles/:id – Delete a Motorcycle**
 
 REQ:
 
@@ -249,7 +249,11 @@ RES:
 
 json { "message": "Motorcycle deleted successfully." }
 
-REVIEWS API
+#REVIEWS API
+
+### **Motorcycle API**
+
+**1
 
 1.1 GET /api/motorcycles/:id/reviews – Get Reviews for a Motorcycle
 
