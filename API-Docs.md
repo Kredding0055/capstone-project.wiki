@@ -26,7 +26,7 @@ REVIEWS:
 1.4 DELETE /api/reviews/:id – Delete a Review
 
 
-MOTORCYCLE IMAGES API
+MOTORCYCLE IMAGES:
 
 2.1 GET /api/motorcycles/:id/images – Get Images for a Motorcycle
 
@@ -35,8 +35,7 @@ MOTORCYCLE IMAGES API
 2.3 DELETE /api/images/:id – Delete an Image
 
 
-FAVORITES API
-
+FAVORITES:
 3.1 GET /api/favorites – Get Favorite Motorcycles
 
 3.2 POST /api/favorites – Add a Favorite Motorcycle
@@ -44,7 +43,7 @@ FAVORITES API
 3.3 DELETE /api/favorites/:id – Delete a Favorite Motorcycle
 
 
-SHOPPING CART API
+SHOPPING CART:
 
 4.1 GET /api/cart – Get Shopping Cart Items
 
