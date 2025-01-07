@@ -1,5 +1,31 @@
 Api docs
 
+# **MOTORCYCLES API ENDPOINTS**
+
+0.1 GET /api/motorcycles – Get All Motorcycles
+0.2 GET /api/motorcycles/:id – Get Motorcycle Details
+0.3 POST /api/motorcycles – Create a New Motorcycle
+0.4 PUT /api/motorcycles/:id – Update a Motorcycle
+0.5 DELETE /api/motorcycles/:id – Delete a Motorcycle
+REVIEWS API
+1.1 GET /api/motorcycles/:id/reviews – Get Reviews for a Motorcycle
+1.2 POST /api/motorcycles/:id/reviews – Add a Review
+1.3 PUT /api/reviews/:id – Update a Review
+1.4 DELETE /api/reviews/:id – Delete a Review
+MOTORCYCLE IMAGES API
+2.1 GET /api/motorcycles/:id/images – Get Images for a Motorcycle
+2.2 POST /api/motorcycles/:id/images – Add an Image
+2.3 DELETE /api/images/:id – Delete an Image
+FAVORITES API
+3.1 GET /api/favorites – Get Favorite Motorcycles
+3.2 POST /api/favorites – Add a Favorite Motorcycle
+3.3 DELETE /api/favorites/:id – Delete a Favorite Motorcycle
+SHOPPING CART API
+4.1 GET /api/cart – Get Shopping Cart Items
+4.2 POST /api/cart – Add a Motorcycle to Cart
+4.3 PUT /api/cart/:id – Update Cart Item Quantity
+4.4 DELETE /api/cart/:id – Delete a Cart Item
+
 
 MOTORCYCLES API
 
