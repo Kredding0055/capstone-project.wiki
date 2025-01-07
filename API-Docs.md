@@ -70,7 +70,11 @@ RES:
 
 json 
 
-[{ "id": 1,
+[
+
+  {
+
+ "id": 1,
 
 "ownerId": 1,
 
@@ -92,7 +96,10 @@ json
 
 "description": "Great bike!",
 
-"createdAt": "12-17-2024" }]
+"createdAt": "12-17-2024" 
+
+  }
+]
 
 Error Handling:500 Internal Server Error
 
