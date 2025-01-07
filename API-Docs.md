@@ -1,12 +1,19 @@
 Api docs
 
-# **MOTORCYCLES API ENDPOINTS**
+# **API ENDPOINTS**
+
+Motorcyles:
 
 0.1 GET /api/motorcycles – Get All Motorcycles
+
 0.2 GET /api/motorcycles/:id – Get Motorcycle Details
+
 0.3 POST /api/motorcycles – Create a New Motorcycle
+
 0.4 PUT /api/motorcycles/:id – Update a Motorcycle
+
 0.5 DELETE /api/motorcycles/:id – Delete a Motorcycle
+
 REVIEWS API
 1.1 GET /api/motorcycles/:id/reviews – Get Reviews for a Motorcycle
 1.2 POST /api/motorcycles/:id/reviews – Add a Review
