@@ -2,7 +2,7 @@ Api docs
 
 # **API ENDPOINTS**
 
-Motorcyles:
+### Motorcyles:
 
 0.1 GET /api/motorcycles – Get All Motorcycles
 
