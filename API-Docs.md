@@ -1,5 +1,3 @@
-Api docs
-
 # **API ENDPOINTS**
 
 ### Motorcyles:
@@ -15,7 +13,7 @@ Api docs
 0.5 DELETE /api/motorcycles/:id – Delete a Motorcycle
 
 
-REVIEWS:
+### REVIEWS:
 
 1.1 GET /api/motorcycles/:id/reviews – Get Reviews for a Motorcycle
 
@@ -26,7 +24,7 @@ REVIEWS:
 1.4 DELETE /api/reviews/:id – Delete a Review
 
 
-MOTORCYCLE IMAGES:
+### MOTORCYCLE IMAGES:
 
 2.1 GET /api/motorcycles/:id/images – Get Images for a Motorcycle
 
@@ -35,7 +33,8 @@ MOTORCYCLE IMAGES:
 2.3 DELETE /api/images/:id – Delete an Image
 
 
-FAVORITES:
+### FAVORITES:
+
 3.1 GET /api/favorites – Get Favorite Motorcycles
 
 3.2 POST /api/favorites – Add a Favorite Motorcycle
@@ -43,7 +42,7 @@ FAVORITES:
 3.3 DELETE /api/favorites/:id – Delete a Favorite Motorcycle
 
 
-SHOPPING CART:
+### SHOPPING CART:
 
 4.1 GET /api/cart – Get Shopping Cart Items
 
