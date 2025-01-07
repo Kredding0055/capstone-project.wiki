@@ -9,7 +9,9 @@ REQ:
 No Body
 RES:
 200 OK
-json [{
+json 
+[
+{
 "id": 1,
 "ownerId": 1,
 "year": 2022,
@@ -22,7 +24,8 @@ json [{
 "state": "NY",
 "description": "Great bike!",
 "createdAt": "12-17-2024"
-}]
+}
+]
 Error Handling:500 Internal Server Error
 json { "error": "An unexpected error occurred while fetching motorcycles." }
 
