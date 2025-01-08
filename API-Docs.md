@@ -7,13 +7,13 @@
 
 0.2 GET /api/users/:id – Get User Details
 
-0.3 POST /api/users – Create a New User
+0.3 POST /api/auth/signup – Create a New User
 
 0.4 PUT /api/users/:id – Update a User
 
 0.5 DELETE /api/users/:id – Delete a User
 
-0.6 POST /api/users/login – Login a User
+0.6 POST /api/auth/login – Login a User
 
 
 ### Motorcyles:
@@ -46,7 +46,7 @@
 
 3.2 POST /api/motorcycles/:id/images – Add an Image
 
-3.3 DELETE /api/images/:id – Delete an Image
+3.3 DELETE /api/motorcycles/:id/images/:id – Delete an Image
 
 
 ### FAVORITES:
